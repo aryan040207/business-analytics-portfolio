@@ -1,1 +1,1 @@
-# Business Analytics Portfolio Hi, I'm [Your Name]. This repository contains my projects and learning from a 30-day business analytics course. ## Skills: Excel | SQL | Power BI | Python | Storytelling ## Projects (coming soon)
+# Business Analytics Portfolio Hi, I'm Aryan Khandare. This repository contains my projects and learning from a 30-day business analytics course. ## Skills: Excel | SQL | Power BI | Python | Storytelling ## Projects (coming soon)
