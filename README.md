@@ -1,2 +1,1 @@
-# business-analytics-portfolio
-My 30-day journey to becoming a Business Analyst: projects in Excel, SQL, Power BI and Python.
+# Business Analytics Portfolio Hi, I'm [Your Name]. This repository contains my projects and learning from a 30-day business analytics course. ## Skills: Excel | SQL | Power BI | Python | Storytelling ## Projects (coming soon)
